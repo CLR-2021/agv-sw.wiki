@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">AGV</h1>
 
-<img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" height="20"/>  <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="license"/>  <img src="https://img.shields.io/github/v/release/CLR-2021/agv-sw" alt="release"/>  <img src="https://img.shields.io/github/last-commit/CLR-2021/agv-sw" alt="last commit"/> 
+<img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" height="20"/>  <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="license"/>  <img src="https://img.shields.io/github/v/release/CLR-2021/agv-sw" alt="release"/>  <img src="https://img.shields.io/github/last-commit/CLR-2021/agv-electrical" alt="last commit"/> 
 
 <p align="center">
   <img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/AGVs.png" alt="AGVs" width="500"/>
@@ -54,7 +54,7 @@ SW tools used: [SolidWorks <img src="https://github.com/CLR-2021/agv-documents/b
    * Manufacturing.
    * etc.
 
-***Progress***: can be found in file [Mechanical_Tasks.xlsx](https://github.com/CLR-2021/agv-mechanical/blob/master/Mechanical_Tasks.xlsx)
+***Progress***: can be found in file [mechanicalTasks.xlsx](https://github.com/CLR-2021/agv-mechanical/blob/master/mechanicalTasks.xlsx)
 
 ***Work***: can be found in [repo](https://github.com/CLR-2021/agv-mechanical)
 
@@ -66,7 +66,7 @@ SW tools used: [SolidWorks <img src="https://github.com/CLR-2021/agv-documents/b
    * PCB design of some boards.
    * etc.
 
-***Progress***: can be found in file [Electrical_Tasks.xlsx](https://github.com/CLR-2021/agv-electrical/blob/master/Electrical_Tasks.xlsx)
+***Progress***: can be found in file [electricalTasks.xlsx](https://github.com/CLR-2021/agv-electrical/blob/master/electricalTasks.xlsx)
 
 ***Work***: can be found in [repo](https://github.com/CLR-2021/agv-electrical)
 
@@ -79,7 +79,7 @@ Platform used: [Arduino Uno <img src="https://github.com/CLR-2021/agv-documents/
    * SW design based on Autosar architecture.
    * Bare Metal programming.
 
-***Progress***: can be found in file [SW_Tasks.xlsx](https://github.com/CLR-2021/agv-sw/blob/master/SW_Tasks.xlsx)
+***Progress***: can be found in file [swTasks.xlsx](https://github.com/CLR-2021/agv-sw/blob/master/swTasks.xlsx)
 
 ***Work***: can be found in [repo](https://github.com/CLR-2021/agv-sw)
 
@@ -88,7 +88,7 @@ SW tools used: [LabView <img src="https://github.com/CLR-2021/agv-documents/blob
 
 ***Responsibilities***: Create an interactive graphical user interface used to control AGV destination and show the current position at real time.
 
-***Progress***: can be found in file [GUI_Tasks.xlsx](https://github.com/CLR-2021/agv-gui/blob/master/GUI_Tasks.xlsx)
+***Progress***: can be found in file [guiTasks.xlsx](https://github.com/CLR-2021/agv-gui/blob/master/guiTasks.xlsx)
 
 ***Work***: can be found in [repo](https://github.com/CLR-2021/agv-gui)
 
