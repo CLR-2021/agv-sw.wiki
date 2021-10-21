@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">AGV</h1>
 
-<img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" height="20"/>  <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="license"/>  <img src="https://img.shields.io/github/v/release/CLR-2021/agv-sw" alt="release"/>  <img src="https://img.shields.io/github/last-commit/CLR-2021/agv-electrical" alt="last commit"/> 
+<img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" height="20"/>  <img src="https://img.shields.io/badge/license-Apache%202.0-blue" alt="license"/>  <img src="https://img.shields.io/github/v/release/CLR-2021/agv-sw" alt="release"/>  <img src="https://img.shields.io/github/last-commit/CLR-2021/agv-sw" alt="last commit"/> 
 
 <p align="center">
   <img src="https://github.com/CLR-2021/agv-documents/blob/master/External/assets/AGVs.png" alt="AGVs" width="500"/>
